@@ -1,0 +1,29 @@
+*{box-sizing:border-box}html,body{height:100%}
+body{margin:0;font-family:-apple-system,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:#0f1115;color:#eaecef;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
+header{padding:16px}h1{margin:0 0 4px;font-size:22px;font-weight:800}header p{margin:0 0 12px;color:#9aa4b2}
+main{padding:8px 0 84px;max-width:980px;margin:0 auto}
+.tabs{display:flex;gap:8px;overflow:auto;padding:0 12px 8px}
+.tab{min-height:40px;padding:10px 12px;border-radius:999px;border:1px solid #2a2f45;background:#161a25;color:#c9d1e1;font-weight:600;touch-action:manipulation}
+.tab.active{background:#2a5bd7;border-color:#3566e4;color:#fff}
+.panel{display:none}.panel.active{display:block}
+.card{background:#171922;border:1px solid #24283a;border-radius:16px;padding:14px;margin:12px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.card h2{margin:0 0 8px;font-size:18px}
+.hint{margin:6px 0 0;color:#8b95a7;font-size:13px}
+.btn-row,.grid2,.controls{display:grid;grid-template-columns:repeat(2,minmax(180px,1fr));gap:12px;align-items:center;margin-top:8px}
+.grid2{grid-template-columns:1fr 1fr}
+.btn{min-width:44px;min-height:44px;padding:12px 14px;border-radius:12px;border:1px solid #2a2f45;background:#1f2333;color:#eaecef;font-weight:700;touch-action:manipulation}
+.btn.primary{background:#2a5bd7;border-color:#3566e4;color:#fff}
+.btn.danger{background:#c03545;border-color:#d64558;color:#fff}
+.btn.ghost{background:#171922}
+label{display:flex;gap:8px;align-items:center;color:#b6bfca}
+input,select{background:#121521;border:1px solid #2a2f45;border-radius:10px;color:#eaecef;padding:8px 10px}
+.small{font-size:12px;color:#8b95a7}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:10px}
+.kpi .box{background:#121521;border:1px solid #24283a;border-radius:12px;padding:10px}
+.kpi .box strong{display:block;font-size:12px;color:#8b95a7}
+.kpi .box span{font-size:18px;font-weight:800}
+.canvas-wrap{background:#0c0e14;border:1px solid #24283a;border-radius:12px;margin-top:10px;overflow:hidden}
+canvas{width:100%;height:180px;display:block}
+footer .actions{position:fixed;left:16px;bottom:16px;display:flex;gap:8px;align-items:center}
+.footnote{position:fixed;right:16px;bottom:22px;color:#8b95a7;font-size:12px}
+.btn.install{background:#2a5bd7;border-color:#3566e4;color:#fff}
